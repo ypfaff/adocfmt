@@ -48,12 +48,25 @@ func newText(src []byte) *text {
 
 func (t *text) word(i int) []byte { return t.src[t.words[i].start:t.words[i].end] }
 
+// gap returns the whitespace between word i and the next.
+func (t *text) gap(i int) []byte { return t.src[t.words[i].end:t.words[i+1].start] }
+
+func (t *text) startsLine(i int) bool {
+	return i == 0 || bytes.Contains(t.gap(i-1), lineEnd)
+}
+
+func (t *text) endsLine(i int) bool {
+	return i == len(t.words)-1 || bytes.Contains(t.gap(i), lineEnd)
+}
+
 // between returns what the reflow writes between word i and the next.
 func (t *text) between(i int) []byte {
-	gap := t.src[t.words[i].end:t.words[i+1].start]
+	gap := t.gap(i)
 	lineBreak := bytes.Contains(gap, lineEnd)
 	switch {
 	case lineBreak && (t.hardBreak(i) || t.dashBesideIndent(i, gap)):
+		return gap
+	case t.plusAloneOnLine(i), t.plusAloneOnLine(i + 1):
 		return gap
 	case t.endsSentence(i), lineBreak && t.keepsLineEnd(i):
 		return lineEnd
@@ -101,6 +114,12 @@ func (t *text) wordEnd(i int) int {
 func (t *text) hardBreak(i int) bool {
 	start := t.words[i].start
 	return string(t.word(i)) == "+" && start > 0 && t.src[start-1] == ' '
+}
+
+// Joined onto the line above, a + would get the space in front that makes it
+// a hard line break.
+func (t *text) plusAloneOnLine(i int) bool {
+	return string(t.word(i)) == "+" && t.startsLine(i) && t.endsLine(i)
 }
 
 // dashBesideIndent reports whether a -- stands on either side of the line end
