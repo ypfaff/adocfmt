@@ -117,6 +117,16 @@
       enabled: false,
     },
     {
+      // Advisories for the golang.org/x modules arrive between Hugo's
+      // releases, so these move by themselves, in one pull request. Hugo's
+      // other dependencies move with Hugo.
+      matchFileNames: ['tools/hugo/go.mod'],
+      matchDepTypes: ['indirect'],
+      matchPackageNames: ['golang.org/x/**'],
+      enabled: true,
+      groupName: 'golang.org/x in the Hugo module',
+    },
+    {
       // Renovate gets no release dates for the JDK, so it cannot wait the week
       // and proposes a new JDK right away instead of never.
       matchDepNames: ['java'],
