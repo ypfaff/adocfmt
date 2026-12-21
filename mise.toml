@@ -3,7 +3,7 @@
 # The same as the toolchain line in go.mod; see the go rule in
 # .github/renovate.json5.
 go = "1.27.5"
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 goreleaser = "2.20.6"
 java = "temurin-25.0.5+8.0.LTS"
 lefthook = "2.3.1"
