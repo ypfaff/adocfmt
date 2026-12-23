@@ -22,7 +22,7 @@ jobs:
 
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: 2026.12.6
+          version: 2026.12.10
 
       # Without a Go version, setup-go takes mise's Go and only adds its cache
       # of modules and builds. The main module has no go.sum, so the cache keys
