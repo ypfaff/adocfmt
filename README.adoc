@@ -6,8 +6,7 @@ image:https://img.shields.io/ossf-scorecard/github.com/ypfaff/adocfmt?label=open
 
 Format your AsciiDoc® without changing what it renders.
 
-adocfmt is at version 0.x: its formatting may still change between releases, though no major changes are currently planned.
-From version 1.0 on, the output stays stable within a major version.
+The output stays stable within a major version.
 
 == Documentation
 
