@@ -6,8 +6,6 @@ image:https://img.shields.io/ossf-scorecard/github.com/ypfaff/adocfmt?label=open
 
 Format your AsciiDoc® without changing what it renders.
 
-The output stays stable within a major version.
-
 == Documentation
 
 The documentation is published at https://ypfaff.github.io/adocfmt/.
