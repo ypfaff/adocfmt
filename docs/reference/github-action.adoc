@@ -9,7 +9,7 @@ The adocfmt action installs adocfmt on a GitHub Actions runner and, by default, 
 
 [source,yaml]
 ----
-- uses: ypfaff/adocfmt@v0
+- uses: ypfaff/adocfmt@v1
 ----
 
 It runs on GitHub-hosted Linux, macOS and Windows runners.

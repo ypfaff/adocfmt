@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: ypfaff/adocfmt@v0
+      - uses: ypfaff/adocfmt@v1
 ----
 +
 The action runs `adocfmt --check .`.
@@ -35,14 +35,14 @@ To check other paths, set the `args` input; see xref:../reference/github-action.
 . Choose the ref in `uses:`, which also picks the adocfmt version:
 +
 --
-* `ypfaff/adocfmt@v0` follows every new 0.x.y release.
-* `ypfaff/adocfmt@v0.1.0` stays on release 0.1.0.
+* `ypfaff/adocfmt@v1` follows every new 1.x.y release.
+* `ypfaff/adocfmt@v1.0.0` stays on release 1.0.0.
 
 Leave the `version` input unset.
 xref:../reference/github-action.adoc#versioning[Versioning] explains why.
 To keep the ref up to date, let a dependency update tool such as https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot[Dependabot] or https://docs.renovatebot.com/modules/manager/github-actions/[Renovate] update it.
 
-TIP: For supply chain security, GitHub recommends pinning an action to a full commit SHA, because a tag can be moved: `uses: ypfaff/adocfmt@<sha> # v0.1.0`.
+TIP: For supply chain security, GitHub recommends pinning an action to a full commit SHA, because a tag can be moved: `uses: ypfaff/adocfmt@<sha> # v1.0.0`.
 See https://docs.github.com/en/actions/reference/security/secure-use#using-third-party-actions[Using third-party actions].
 --
 
