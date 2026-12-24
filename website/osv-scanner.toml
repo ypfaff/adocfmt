@@ -18,3 +18,9 @@ reason = "DOMPurify comes bundled in mermaid.min.js, but Mermaid does not set SA
 id = "GHSA-hrxw-jjj6-2g2j"
 ignoreUntil = 2027-02-07
 reason = "DOMPurify comes bundled in mermaid.min.js, but Mermaid does not set SAFE_FOR_TEMPLATES; the static site renders only its own diagrams."
+
+[[IgnoredVulns]]
+id = "GHSA-mc5p-3gj7-h877"
+# Delete with the first Mermaid release that bundles es-toolkit 1.53.1 or later.
+ignoreUntil = 2027-02-18
+reason = "es-toolkit comes bundled in mermaid.min.js, but exploiting it needs attacker-written template options; the static site renders only its own diagrams."
