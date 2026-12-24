@@ -23,6 +23,8 @@ It reports what it found and writes nothing.
 * No rule changes what the rendered document shows.
 The rendering that counts is Asciidoctor's, the reference implementation of AsciiDoc.
 Rare exceptions come from what adocfmt cannot see, such as a style that an included file passes on to the block below it.
+* The formatting rules change only with a new major version.
+A bug fix can still change the output for a document that was formatted wrongly before.
 
 xref:../explanation/safety.adoc[How adocfmt keeps your document safe] gives the reasons, and the xref:../contributing/testing-strategy.adoc#guarantees[testing strategy] shows how the tests check them.
 
