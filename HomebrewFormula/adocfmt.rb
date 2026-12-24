@@ -8,23 +8,23 @@ class Adocfmt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ypfaff/adocfmt/releases/download/v0.8.1/adocfmt_0.8.1_darwin_arm64.tar.gz"
-      sha256 "0fb90e3c701c67c2d9c1db8315322c73f1c631a1f54237d45469d07e2e7329da"
+      url "https://github.com/ypfaff/adocfmt/releases/download/v1.0.0/adocfmt_1.0.0_darwin_arm64.tar.gz"
+      sha256 "6379748662cf2418f19e2d2c00d567c1553426c5b8ea0be684d02d295ff40908"
     end
     on_intel do
-      url "https://github.com/ypfaff/adocfmt/releases/download/v0.8.1/adocfmt_0.8.1_darwin_amd64.tar.gz"
-      sha256 "12e1e28dacf53b9f50437b2182cea073e4629a13391d84e8ec8de82d3113ec44"
+      url "https://github.com/ypfaff/adocfmt/releases/download/v1.0.0/adocfmt_1.0.0_darwin_amd64.tar.gz"
+      sha256 "46f58457a458b923706bff7664ab29f0a655579717bc7f1b56a8498b155cce61"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ypfaff/adocfmt/releases/download/v0.8.1/adocfmt_0.8.1_linux_arm64.tar.gz"
-      sha256 "8f87871b2bdf61ab4c4e33b1512d2e5c351a749866e6073eed14229499a6dcd5"
+      url "https://github.com/ypfaff/adocfmt/releases/download/v1.0.0/adocfmt_1.0.0_linux_arm64.tar.gz"
+      sha256 "4655c8063312c6cafd9c6cf3d81dd2497a47cd5280b1cab6d7180654fcf1623d"
     end
     on_intel do
-      url "https://github.com/ypfaff/adocfmt/releases/download/v0.8.1/adocfmt_0.8.1_linux_amd64.tar.gz"
-      sha256 "27ddb78513513b1304367e2ddf29aec49115d4e085aaffc877d1a862e2e257ea"
+      url "https://github.com/ypfaff/adocfmt/releases/download/v1.0.0/adocfmt_1.0.0_linux_amd64.tar.gz"
+      sha256 "ba5d0d1b7ebed0e39594d996878af5ff3a1eb25082e3232d15425863fdfdce31"
     end
   end
 
